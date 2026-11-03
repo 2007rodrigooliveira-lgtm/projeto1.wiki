@@ -1,5 +1,7 @@
 # A sintax não-standard
 
+[Ir para a pagina Home](Home)
+
 ## Tabelas
 
 |Numero | Nome| Morada|
